@@ -1,0 +1,14 @@
+# Source archives, kept locally only. These are the raw scrape of the old
+# site plus the client's Facebook flyers, roughly 130MB, and none of it is
+# served by the site. The deployable photos live in images/.
+_source-images/
+_source-flyers/
+scraped-source/
+
+# Local preview cache
+.firecrawl/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
